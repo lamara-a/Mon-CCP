@@ -1,5 +1,5 @@
 [app]
-title = Gestion Solde
+title = Mon-CCP
 package.name = gestionsolde
 package.domain = org.example
 
